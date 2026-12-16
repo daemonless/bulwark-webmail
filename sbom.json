@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T21:08:32Z",
+  "generated": "2026-12-16T10:39:06Z",
   "image": "bulwark-webmail",
   "tags": {
     "latest": {
-      "app_version": "1.22.2",
+      "app_version": "1.23.0",
       "arch": "amd64",
-      "generated": "2026-12-02T21:07:50Z",
+      "generated": "2026-12-16T10:38:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -309,7 +309,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -381,14 +381,14 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -525,7 +525,7 @@
           {
             "name": "bulwark-webmail",
             "purl": "",
-            "version": "1.22.2"
+            "version": "1.23.0"
           },
           {
             "name": "caniuse-lite",
