@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T10:39:06Z",
+  "generated": "2026-12-19T22:17:17Z",
   "image": "bulwark-webmail",
   "tags": {
     "latest": {
-      "app_version": "1.23.0",
+      "app_version": "1.24.0",
       "arch": "amd64",
-      "generated": "2026-12-16T10:38:23Z",
+      "generated": "2026-12-19T22:16:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -525,7 +525,7 @@
           {
             "name": "bulwark-webmail",
             "purl": "",
-            "version": "1.23.0"
+            "version": "1.24.0"
           },
           {
             "name": "caniuse-lite",
@@ -635,7 +635,7 @@
           {
             "name": "semver",
             "purl": "",
-            "version": "7.8.5"
+            "version": "7.8.6"
           },
           {
             "name": "sharp",
@@ -645,7 +645,7 @@
           {
             "name": "source-map-js",
             "purl": "",
-            "version": "1.2.2"
+            "version": "1.3.0"
           },
           {
             "name": "standard-as-callback",
