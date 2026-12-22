@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T22:17:17Z",
+  "generated": "2026-12-22T11:58:26Z",
   "image": "bulwark-webmail",
   "tags": {
-    "latest": {
+    "latest-amd64": {
       "app_version": "1.24.0",
       "arch": "amd64",
-      "generated": "2026-12-19T22:16:37Z",
+      "generated": "2026-12-22T11:57:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -277,10 +277,10 @@
           },
           {
             "licenses": [
-              "ISCL"
+              "BSD2CLAUSE"
             ],
-            "name": "execline",
-            "version": "2.9.8.1"
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -406,25 +406,11 @@
           },
           {
             "licenses": [
-              "ISCL"
-            ],
-            "name": "s6",
-            "version": "2.14.0.1"
-          },
-          {
-            "licenses": [
               "MIT",
               "APACHE20"
             ],
             "name": "simdjson",
             "version": "5.0.5"
-          },
-          {
-            "licenses": [
-              "ISCL"
-            ],
-            "name": "skalibs",
-            "version": "2.14.5.1"
           },
           {
             "licenses": [
@@ -671,7 +657,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 62,
+        "freebsd": 60,
         "go": 0,
         "java": 0,
         "node": 42,
@@ -679,7 +665,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 104
+        "total": 102
       }
     }
   }
