@@ -5,7 +5,22 @@
 # --------------------------------------------------------------------------
 
 ARG BASE_VERSION=15
-FROM ghcr.io/daemonless/base:${BASE_VERSION}
+ARG FREEBSD_ARCH=amd64
+
+# --- Stage 1a: amd64 payload (from CI build-web artifact in build context) ---
+FROM scratch AS payload-amd64
+COPY bulwark-standalone/ /app/
+COPY bulwark-static/ /app/.next/static/
+COPY bulwark-public/ /app/public/
+COPY version /app/version
+
+# --- Stage 1b: aarch64 payload (reuses pure-JS + sharp-wasm32 /app from published amd64 image) ---
+FROM --platform=freebsd/amd64 ghcr.io/daemonless/bulwark-webmail:latest AS payload-aarch64
+
+FROM payload-${FREEBSD_ARCH} AS payload
+
+# --- Stage 2: Runtime ---
+FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 WORKDIR /app
 
@@ -42,16 +57,15 @@ RUN pkg update && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
-COPY bulwark-standalone/ ./
-COPY bulwark-static/ ./.next/static
-COPY bulwark-public/ ./public
-COPY version /app/version
+COPY --from=payload --chown=bsd:bsd /app /app
 
 COPY root/ /
+RUN chmod +x /daemonless/libexec/bulwark-webmail
+
+CMD ["/daemonless/libexec/bulwark-webmail"]
 
 RUN mkdir -p /config/admin /config/admin-state /config/settings /config/telemetry && \
-    chown -R bsd:bsd /config /app && \
-    chmod +x /etc/services.d/bulwark-webmail/run
+    chown -R bsd:bsd /config
 
 EXPOSE 3000
 
