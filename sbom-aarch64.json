@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23T19:46:24Z",
+  "generated": "2026-12-23T23:49:33Z",
   "image": "bulwark-webmail",
   "tags": {
     "latest-aarch64": {
       "app_version": "1.25.0",
       "arch": "aarch64",
-      "generated": "2026-12-23T19:45:44Z",
+      "generated": "2026-12-23T23:48:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
