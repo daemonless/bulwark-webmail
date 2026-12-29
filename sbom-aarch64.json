@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T09:33:27Z",
+  "generated": "2026-12-29T00:25:04Z",
   "image": "bulwark-webmail",
   "tags": {
     "latest-aarch64": {
-      "app_version": "1.26.1",
+      "app_version": "1.26.2",
       "arch": "aarch64",
-      "generated": "2026-12-27T09:32:36Z",
+      "generated": "2026-12-29T00:24:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -395,7 +395,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -504,7 +504,7 @@
           {
             "name": "bulwark-webmail",
             "purl": "",
-            "version": "1.26.1"
+            "version": "1.26.2"
           },
           {
             "name": "caniuse-lite",
