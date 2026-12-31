@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T08:54:11Z",
+  "generated": "2026-12-31T23:39:45Z",
   "image": "bulwark-webmail",
   "tags": {
     "latest-aarch64": {
       "app_version": "1.26.3",
       "arch": "aarch64",
-      "generated": "2026-12-29T08:53:16Z",
+      "generated": "2026-12-31T23:38:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -267,6 +267,13 @@
             ],
             "name": "corepack",
             "version": "0.36.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -650,7 +657,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 59,
+        "freebsd": 60,
         "go": 0,
         "java": 0,
         "node": 42,
@@ -658,7 +665,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 101
+        "total": 102
       }
     }
   }
