@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T08:34:53Z",
+  "generated": "2026-12-31T23:47:45Z",
   "image": "bulwark-webmail",
   "tags": {
     "latest-amd64": {
-      "app_version": "1.26.3",
+      "app_version": "1.26.4",
       "arch": "amd64",
-      "generated": "2026-12-29T08:34:19Z",
+      "generated": "2026-12-31T23:47:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -272,6 +272,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -437,16 +444,6 @@
             "version": "6.0.0"
           },
           {
-            "name": "@edge-runtime/ponyfill",
-            "purl": "",
-            "version": "4.0.0"
-          },
-          {
-            "name": "@edge-runtime/primitives",
-            "purl": "",
-            "version": "6.0.0"
-          },
-          {
             "name": "@emnapi/runtime",
             "purl": "",
             "version": "1.11.3"
@@ -464,7 +461,7 @@
           {
             "name": "@img/sharp-wasm32",
             "purl": "",
-            "version": "0.35.5"
+            "version": "0.35.6"
           },
           {
             "name": "@ioredis/commands",
@@ -474,7 +471,7 @@
           {
             "name": "@next/env",
             "purl": "",
-            "version": "16.4.6"
+            "version": "16.5.3"
           },
           {
             "name": "@opentelemetry/api",
@@ -489,7 +486,7 @@
           {
             "name": "@swc/helpers",
             "purl": "",
-            "version": "0.5.23"
+            "version": "0.5.24"
           },
           {
             "name": "baseline-browser-mapping",
@@ -504,7 +501,7 @@
           {
             "name": "bulwark-webmail",
             "purl": "",
-            "version": "1.26.3"
+            "version": "1.26.4"
           },
           {
             "name": "caniuse-lite",
@@ -564,7 +561,7 @@
           {
             "name": "next",
             "purl": "",
-            "version": "16.4.6"
+            "version": "16.5.3"
           },
           {
             "name": "picocolors",
@@ -589,7 +586,7 @@
           {
             "name": "react-is",
             "purl": "",
-            "version": "19.3.0-canary-278794d7-20261002"
+            "version": "19.3.0-canary-89d7b2b4-20261123"
           },
           {
             "name": "react-refresh",
@@ -619,7 +616,7 @@
           {
             "name": "sharp",
             "purl": "",
-            "version": "0.35.5"
+            "version": "0.35.6"
           },
           {
             "name": "source-map-js",
@@ -650,15 +647,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 59,
+        "freebsd": 60,
         "go": 0,
         "java": 0,
-        "node": 42,
+        "node": 40,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 101
+        "total": 100
       }
     }
   }
