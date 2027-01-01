@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T23:39:45Z",
+  "generated": "2027-01-01T00:37:51Z",
   "image": "bulwark-webmail",
   "tags": {
     "latest-aarch64": {
-      "app_version": "1.26.3",
+      "app_version": "1.26.4",
       "arch": "aarch64",
-      "generated": "2026-12-31T23:38:50Z",
+      "generated": "2027-01-01T00:37:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -444,16 +444,6 @@
             "version": "6.0.0"
           },
           {
-            "name": "@edge-runtime/ponyfill",
-            "purl": "",
-            "version": "4.0.0"
-          },
-          {
-            "name": "@edge-runtime/primitives",
-            "purl": "",
-            "version": "6.0.0"
-          },
-          {
             "name": "@emnapi/runtime",
             "purl": "",
             "version": "1.11.3"
@@ -471,7 +461,7 @@
           {
             "name": "@img/sharp-wasm32",
             "purl": "",
-            "version": "0.35.5"
+            "version": "0.35.6"
           },
           {
             "name": "@ioredis/commands",
@@ -481,7 +471,7 @@
           {
             "name": "@next/env",
             "purl": "",
-            "version": "16.4.6"
+            "version": "16.5.3"
           },
           {
             "name": "@opentelemetry/api",
@@ -496,7 +486,7 @@
           {
             "name": "@swc/helpers",
             "purl": "",
-            "version": "0.5.23"
+            "version": "0.5.24"
           },
           {
             "name": "baseline-browser-mapping",
@@ -511,7 +501,7 @@
           {
             "name": "bulwark-webmail",
             "purl": "",
-            "version": "1.26.3"
+            "version": "1.26.4"
           },
           {
             "name": "caniuse-lite",
@@ -571,7 +561,7 @@
           {
             "name": "next",
             "purl": "",
-            "version": "16.4.6"
+            "version": "16.5.3"
           },
           {
             "name": "picocolors",
@@ -596,7 +586,7 @@
           {
             "name": "react-is",
             "purl": "",
-            "version": "19.3.0-canary-278794d7-20261002"
+            "version": "19.3.0-canary-89d7b2b4-20261123"
           },
           {
             "name": "react-refresh",
@@ -626,7 +616,7 @@
           {
             "name": "sharp",
             "purl": "",
-            "version": "0.35.5"
+            "version": "0.35.6"
           },
           {
             "name": "source-map-js",
@@ -660,12 +650,12 @@
         "freebsd": 60,
         "go": 0,
         "java": 0,
-        "node": 42,
+        "node": 40,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 102
+        "total": 100
       }
     }
   }
