@@ -3,7 +3,7 @@ name: bulwark-webmail
 x-daemonless:
   title: "Bulwark Webmail"
   icon: ":material-email:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Modern self-hosted webmail client for Stalwart Mail Server, powered by JMAP."
   upstream_url: "https://github.com/bulwarkmail/webmail"
   web_url: "https://bulwarkmail.org/"
